@@ -5,4 +5,5 @@ For developing new methods, java will be a priority simply because it is more po
 To develop whole new tools with higher efficiency, C++ may be the best choice.
 
 Some of the dependencies of ImageJ are also very powerful such as Icy and MicroManager.
- 
+
+This repo contains a lot of useful ImageJ macros/plugins which allows for automation in image processing and data analysis.
